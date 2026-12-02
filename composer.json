@@ -1,0 +1,47 @@
+{
+    "name": "prestashopheaven/runtime-rich-text",
+    "description": "Turns HTML from a rich text editor (TinyMCE, a webservice) into a whitelisted node tree that a template renders with every text escaped, so no merchant HTML reaches the page as it is and no nofilter is needed; and into plain text (JSON-LD, previews).",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "George van Engers",
+            "email": "vanengers@gmail.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "PrestaShopHeaven\\Runtime\\RichText\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "PrestaShopHeaven\\Runtime\\RichText\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "1.x-dev"
+        },
+        "prestashopheaven": {
+            "kind": "runtime",
+            "use-when": "A module shows HTML that a merchant or an API client wrote (an answer, a description) in the front office or in structured data, and must pass the online validator, which refuses nofilter.",
+            "keywords": [
+                "rich-text",
+                "html",
+                "sanitize",
+                "whitelist",
+                "nofilter",
+                "smarty",
+                "escape",
+                "tinymce",
+                "json-ld",
+                "plain-text",
+                "security"
+            ]
+        }
+    }
+}
